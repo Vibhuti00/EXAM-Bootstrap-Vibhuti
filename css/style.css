@@ -1,0 +1,55 @@
+.navbar-nav {
+    width: 100%;
+    justify-content: flex-end;
+}
+
+.banner-top {
+    margin-top: 70px;
+    padding: 40px;
+    position: relative;
+}
+
+.banner-img {
+    border-radius: 50% 50% 0% 50%;
+    border: 15px solid black;
+    position: relative;
+    z-index: 99;
+    overflow: hidden;
+}
+
+.navbar-toggler {
+    box-shadow: none;
+    border: 2px solid rgb(187, 187, 187);
+    padding: 5px 10px;
+}
+
+.banner-top::before {
+    content: "";
+    background-image: url('../img/dots.png');
+    position: absolute;
+    top: 0;
+    left: -40px;
+    right: 0;
+    bottom: 0;
+    background-position: left;
+    background-size: cover;
+    animation-name: rotate;
+    animation-duration: 80s;
+    animation-iteration-count: infinite;
+}
+
+.main-section {
+    padding: 50px 100px;
+}
+
+.banner-top::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    width: 200vw;
+    border: 20px solid red;
+    border-radius: 310px;
+    background: #fff;
+}
